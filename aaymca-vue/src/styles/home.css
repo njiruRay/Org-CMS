@@ -1,0 +1,190 @@
+.hero-banner {
+  padding: 0;
+  width: 100%;
+}
+
+.hero-banner__img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.aaymca-stats {
+  width: 100%;
+}
+
+.aaymca-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+}
+
+.aaymca-stat {
+  min-height: 130px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.aaymca-stat__number {
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.aaymca-stat__label {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.aaymca-stat--red {
+  background: #d51a3c;
+  color: #fff;
+}
+
+.aaymca-stat--yellow {
+  background: #f6c300;
+  color: #111;
+}
+
+.aaymca-stat--grey {
+  background: #e7e7e7;
+  color: #111;
+}
+
+.aaymca-stat--orange {
+  background: #ff4a17;
+  color: #fff;
+}
+
+.facilities {
+  background-color: var(--black);
+  background-image: url('/images/pattern_bg.png');
+  background-repeat: repeat;
+  padding: 32px 0 48px;
+}
+
+.vision-logo {
+  max-width: 420px;
+  width: 100%;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.pillar-card {
+  min-width: 0;
+  font-family: Inter, sans-serif;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.pillar-card__top {
+  padding: 8px 18px 6px;
+  text-align: center;
+}
+
+.pillar-card__icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 2px;
+  object-fit: contain;
+}
+
+.pillar-card__title {
+  margin: 4px 0 2px;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #000000;
+  font-weight: 700;
+}
+
+.pillar-card__text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #000000;
+}
+
+.pillar-card__image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  padding: 0 16px;
+  box-sizing: border-box;
+  margin-top: 8px;
+}
+
+.pillar-card__bottom {
+  padding: 10px 20px 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.pillar-card__linkwrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #d73c24;
+  font-weight: bold;
+}
+
+.pillar-card__link {
+  color: #d73c24;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.pillar-card__arrow {
+  width: 16px;
+  height: 16px;
+}
+
+.home-loading {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+@media (max-width: 1200px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 992px) {
+  .aaymca-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner__img {
+    height: 320px;
+  }
+
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .aaymca-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

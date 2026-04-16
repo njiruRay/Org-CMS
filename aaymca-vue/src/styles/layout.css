@@ -1,0 +1,91 @@
+.bg-orange { background-color: var(--orange); }
+.bg-black { background-color: var(--black); }
+.bg-gray { background-color: var(--gray); }
+
+.text-orange { color: var(--orange) !important; }
+.text-black { color: var(--black); }
+.text-gray { color: var(--gray); }
+
+.fs-7 {
+  font-size: 0.875rem;
+}
+
+.header-hover:hover {
+  color: var(--light-gray) !important;
+}
+
+.navbar-toggler:focus,
+.btn:hover,
+.btn:focus,
+.btn:active,
+.btn:focus:active {
+  box-shadow: none;
+}
+
+.btn-outline-primary {
+  border: 3px solid var(--orange);
+}
+
+.btn-primary {
+  background-color: var(--orange);
+  border-color: var(--orange);
+}
+
+.btn-primary:hover,
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-primary:focus {
+  opacity: 0.9;
+  background-color: var(--orange);
+  border-color: var(--orange);
+}
+
+.navbar.navbar-light .navbar-nav .nav-link {
+  color: #000 !important;
+}
+
+.dropdown-menu {
+  border-radius: 0;
+  border: 1px solid #eee;
+}
+
+.dropdown-item {
+  font-weight: 500;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f8f8;
+  color: var(--orange);
+}
+
+.footer-logo {
+  max-width: 120px;
+}
+
+.footer-text {
+  font-size: 0.8rem;
+}
+
+.page-placeholder {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  background: #f7f7f7;
+}
+
+.page-placeholder h1 {
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #272a31;
+}
+
+.page-placeholder p {
+  color: #555;
+  font-size: 1.05rem;
+}
+
+@media (min-width: 678px) {
+  .footer-text {
+    font-size: 1rem;
+  }
+}

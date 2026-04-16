@@ -1,0 +1,42 @@
+@import "/fonts/cocogoose/style.css";
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;1,100;1,300;1,400&family=Nanum+Gothic&display=swap');
+
+:root {
+  --orange: #ec5242;
+  --black: #272a31;
+  --light-gray: #d3d3d3;
+  --gray: #3e3e3e;
+  --cg-regular: 'Cocogoose Pro Regular';
+  --cg-light: 'Cocogoose Pro Light';
+  --cg-ulight: 'Cocogoose Pro UltraLight';
+  --nanum-gothic: 'Nanum Gothic';
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  padding-top: 110px;
+  margin: 0;
+}
+
+a,
+a:hover {
+  text-decoration: none;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+}
+
+.container {
+  width: 95%;
+}
+
+@media (min-width: 678px) {
+  .container {
+    width: 1140px;
+  }
+}
